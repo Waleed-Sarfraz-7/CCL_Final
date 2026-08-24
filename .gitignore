@@ -1,0 +1,4 @@
+mini_compiler
+mini_compiler.exe
+build/
+*.o

@@ -1,0 +1,51 @@
+Lexical analysis complete (single-buffer strategy): 36 tokens.
+
+Syntax Error at line 2:
+  Missing ')' for '(' opened at line 2; reached '\n' (NEWLINE).
+  Expected ')'.
+  Recovery: Phrase-level recovery.
+  Action: Inserted missing ')' (end of group assumed).
+  Parsing continued.
+
+Syntax Error at line 3:
+  Statement begins with unexpected token '*' (MULTIPLY).
+  Expected IDENTIFIER, NUMBER or '('.
+  Recovery: Panic-mode recovery.
+  Action: Skipped tokens until newline/end of file.
+  Parsing continued.
+
+Syntax Error at line 4:
+  Empty parentheses '()'.
+  Expected an expression between '(' and ')'.
+  Recovery: Error production.
+  Action: Used placeholder value 0 for the empty group.
+  Parsing continued.
+
+Syntax Error at line 6:
+  Unary sign '+' where an operand was required (misplaced/repeated operator).
+  Expected NUMBER, IDENTIFIER or '('.
+  Recovery: Error production.
+  Action: Treated '+' as the sign of the following operand.
+  Parsing continued.
+
+Syntax Error at line 6:
+  Unexpected token 'sign' (IDENTIFIER) after end of expression.
+  Expected NEWLINE or EOF.
+  Recovery: Phrase-level recovery.
+  Action: Deleted unexpected token(s) up to end of line.
+  Parsing continued.
+Parsing complete: 5 statement(s).
+Line 2: ok1 = 5
+Line 4: ok2 = 0
+Line 5: ok3 = 5
+
+Evaluation Error at line 6:
+  Undefined variable 'leading' (used before assignment).
+  Parsing continued.
+Line 7: final = 10
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      5  (panic-mode: 1, phrase-level: 2, error-productions: 2)
+Evaluation errors:  1
+Result: finished with 6 error(s); parsing recovered and continued.
+=====================================================

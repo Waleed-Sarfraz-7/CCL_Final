@@ -1,0 +1,7 @@
+# tiny input: far below one 4096-byte buffer
+v1 = 1 * 10
+v2 = 2 * 10
+v3 = 3 * 10
+v4 = 4 * 10
+v5 = 5 * 10
+sum = v1 + v2 + v3 + v4 + v5

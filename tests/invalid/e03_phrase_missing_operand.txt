@@ -1,0 +1,5 @@
+# Phrase-level recovery: missing operands (trailing operators, stray tokens)
+p = 5 +
+q = 12 *
+r = / 6
+u = p + q + r

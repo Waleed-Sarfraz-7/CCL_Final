@@ -1,0 +1,5 @@
+# Phrase-level recovery: missing closing parentheses are inserted locally
+a = (3 + 4 * 2
+b = ((1 + 2)
+c = (a + b)
+d = (2 + 3) * (4 + 6

@@ -1,0 +1,7 @@
+# Panic-mode recovery: statements that cannot begin are skipped to the next line
+x = 5
+* 9 + 1
+) 2
+/ 8
+y = x + 3
+z = y * y

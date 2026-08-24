@@ -1,0 +1,7 @@
+# Many errors in one file: the parser must recover and continue every time
+ok1 = (2 + 3
+* nonsense
+ok2 = ok1 * ()
+ok3 = ok1 + ok2
++ leading sign line
+final = ok3 * 2

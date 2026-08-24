@@ -1,0 +1,5 @@
+# Valid expression tests - basic arithmetic
+3 + 4
+10 - 7
+6 * 7
+8 / 2

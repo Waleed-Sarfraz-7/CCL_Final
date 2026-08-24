@@ -1,0 +1,17 @@
+# Variables: assignment, lookup, reassignment, use in expressions
+x = 10
+y = 5
+x + y * 2
+z = x * y
+z - x
+rate = 2.5
+hours = 8
+pay = rate * hours
+pay
+x = x + 1
+total = x + y + z
+total
+counter = 1
+counter = counter + 1
+counter = counter + 1
+counter

@@ -1,0 +1,40 @@
+
+Lexical Error at line 2:
+  Illegal character '@'.
+  Action: Character skipped; lexing continued.
+  Parsing continued.
+
+Lexical Error at line 3:
+  Malformed number '3.4.5'.
+  Action: Invalid digit sequence discarded; kept numeric prefix.
+  Parsing continued.
+
+Lexical Error at line 4:
+  Malformed number '12abc'.
+  Action: Invalid digit sequence discarded; kept numeric prefix.
+  Parsing continued.
+
+Lexical Error at line 6:
+  Illegal character '$'.
+  Action: Character skipped; lexing continued.
+  Parsing continued.
+Lexical analysis complete (single-buffer strategy): 27 tokens.
+
+Syntax Error at line 2:
+  Unexpected token '2' (NUMBER) after end of expression.
+  Expected NEWLINE or EOF.
+  Recovery: Phrase-level recovery.
+  Action: Deleted unexpected token(s) up to end of line.
+  Parsing continued.
+Parsing complete: 5 statement(s).
+Line 2: price = 10
+Line 3: bad = 3.4
+Line 4: mix = 13
+Line 5: clean = 23
+Line 6: weird = 5
+================ COMPILATION SUMMARY ================
+Lexical errors:     4
+Syntax errors:      1  (panic-mode: 0, phrase-level: 1, error-productions: 0)
+Evaluation errors:  0
+Result: finished with 5 error(s); parsing recovered and continued.
+=====================================================

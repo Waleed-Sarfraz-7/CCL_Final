@@ -1,0 +1,17 @@
+Lexical analysis complete (single-buffer strategy): 40 tokens.
+Parsing complete: 9 statement(s).
+Line 2: 0.75
+Line 3: 7
+Line 4: 3.5
+Line 5: 3
+Line 6: 10
+Line 7: 2.2
+Line 8: price = 19.99
+Line 9: tax = 0.9995
+Line 10: 20.9895
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      0  (panic-mode: 0, phrase-level: 0, error-productions: 0)
+Evaluation errors:  0
+Result: input processed successfully with no errors.
+=====================================================

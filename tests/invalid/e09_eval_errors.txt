@@ -1,0 +1,6 @@
+# Evaluation errors: division by zero and use before assignment
+d = 10 / 0
+e = undefined_var + 1
+f = 20 / (5 - 5)
+g = 6 * 7
+h = g / 2

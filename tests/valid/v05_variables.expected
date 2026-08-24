@@ -1,0 +1,24 @@
+Lexical analysis complete (single-buffer strategy): 76 tokens.
+Parsing complete: 16 statement(s).
+Line 2: x = 10
+Line 3: y = 5
+Line 4: 20
+Line 5: z = 50
+Line 6: 40
+Line 7: rate = 2.5
+Line 8: hours = 8
+Line 9: pay = 20
+Line 10: 20
+Line 11: x = 11
+Line 12: total = 66
+Line 13: 66
+Line 14: counter = 1
+Line 15: counter = 2
+Line 16: counter = 3
+Line 17: 3
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      0  (panic-mode: 0, phrase-level: 0, error-productions: 0)
+Evaluation errors:  0
+Result: input processed successfully with no errors.
+=====================================================

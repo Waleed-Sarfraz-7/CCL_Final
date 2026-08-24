@@ -1,0 +1,12 @@
+Lexical analysis complete (single-buffer strategy): 18 tokens.
+Parsing complete: 4 statement(s).
+Line 2: 7
+Line 3: 3
+Line 4: 42
+Line 5: 4
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      0  (panic-mode: 0, phrase-level: 0, error-productions: 0)
+Evaluation errors:  0
+Result: input processed successfully with no errors.
+=====================================================

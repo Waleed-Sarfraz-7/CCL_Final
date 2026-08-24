@@ -1,0 +1,7 @@
+# Error production EP3: misplaced assignment (numeric LHS, mid-expression,
+# chained assignment)
+2 = 3
+v = 4
+v + 1 = 7
+w = v = 9
+z = w + v

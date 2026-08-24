@@ -1,0 +1,7 @@
+# Error production EP2: unary +/- where an operand is required
+# (repeated operators, leading sign)
+g = -5
+h = 3 + + 4
+i = 6 * -2
+j = --8
+total = g + h + i + j

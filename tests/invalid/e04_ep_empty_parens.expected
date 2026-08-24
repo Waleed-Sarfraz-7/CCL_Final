@@ -1,0 +1,33 @@
+Lexical analysis complete (single-buffer strategy): 29 tokens.
+
+Syntax Error at line 2:
+  Empty parentheses '()'.
+  Expected an expression between '(' and ')'.
+  Recovery: Error production.
+  Action: Used placeholder value 0 for the empty group.
+  Parsing continued.
+
+Syntax Error at line 3:
+  Empty parentheses '()'.
+  Expected an expression between '(' and ')'.
+  Recovery: Error production.
+  Action: Used placeholder value 0 for the empty group.
+  Parsing continued.
+
+Syntax Error at line 4:
+  Empty parentheses '()'.
+  Expected an expression between '(' and ')'.
+  Recovery: Error production.
+  Action: Used placeholder value 0 for the empty group.
+  Parsing continued.
+Parsing complete: 4 statement(s).
+Line 2: m = 0
+Line 3: n = 5
+Line 4: k = 0
+Line 5: sum = 5
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      3  (panic-mode: 0, phrase-level: 0, error-productions: 3)
+Evaluation errors:  0
+Result: finished with 3 error(s); parsing recovered and continued.
+=====================================================

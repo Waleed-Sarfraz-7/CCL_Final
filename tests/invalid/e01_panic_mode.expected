@@ -1,0 +1,32 @@
+Lexical analysis complete (single-buffer strategy): 29 tokens.
+
+Syntax Error at line 3:
+  Statement begins with unexpected token '*' (MULTIPLY).
+  Expected IDENTIFIER, NUMBER or '('.
+  Recovery: Panic-mode recovery.
+  Action: Skipped tokens until newline/end of file.
+  Parsing continued.
+
+Syntax Error at line 4:
+  Statement begins with unexpected token ')' (RPAREN).
+  Expected IDENTIFIER, NUMBER or '('.
+  Recovery: Panic-mode recovery.
+  Action: Skipped tokens until newline/end of file.
+  Parsing continued.
+
+Syntax Error at line 5:
+  Statement begins with unexpected token '/' (DIVIDE).
+  Expected IDENTIFIER, NUMBER or '('.
+  Recovery: Panic-mode recovery.
+  Action: Skipped tokens until newline/end of file.
+  Parsing continued.
+Parsing complete: 3 statement(s).
+Line 2: x = 5
+Line 6: y = 8
+Line 7: z = 64
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      3  (panic-mode: 3, phrase-level: 0, error-productions: 0)
+Evaluation errors:  0
+Result: finished with 3 error(s); parsing recovered and continued.
+=====================================================

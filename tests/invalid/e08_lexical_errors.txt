@@ -1,0 +1,6 @@
+# Lexical errors: illegal characters and malformed numbers
+price = 10 @ 2
+bad = 3.4.5
+mix = 12abc + 1
+clean = price + mix
+weird = 5 $

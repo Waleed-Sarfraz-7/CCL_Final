@@ -1,0 +1,22 @@
+Lexical analysis complete (single-buffer strategy): 36 tokens.
+Parsing complete: 5 statement(s).
+
+Evaluation Error at line 2:
+  Division by zero.
+  Parsing continued.
+
+Evaluation Error at line 3:
+  Undefined variable 'undefined_var' (used before assignment).
+  Parsing continued.
+
+Evaluation Error at line 4:
+  Division by zero.
+  Parsing continued.
+Line 5: g = 42
+Line 6: h = 21
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      0  (panic-mode: 0, phrase-level: 0, error-productions: 0)
+Evaluation errors:  3
+Result: finished with 3 error(s); parsing recovered and continued.
+=====================================================

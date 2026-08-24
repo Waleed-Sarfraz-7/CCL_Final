@@ -1,0 +1,34 @@
+Lexical analysis complete (single-buffer strategy): 29 tokens.
+
+Syntax Error at line 3:
+  Assignment '=' outside a statement-initial 'IDENTIFIER =' position.
+  Expected '+', '-', '*', '/', ')', NEWLINE or EOF.
+  Recovery: Error production.
+  Action: Parsed right-hand side and ignored the assignment.
+  Parsing continued.
+
+Syntax Error at line 5:
+  Assignment '=' outside a statement-initial 'IDENTIFIER =' position.
+  Expected '+', '-', '*', '/', ')', NEWLINE or EOF.
+  Recovery: Error production.
+  Action: Parsed right-hand side and ignored the assignment.
+  Parsing continued.
+
+Syntax Error at line 6:
+  Second assignment '=' inside an assignment statement.
+  Expected '+', '-', '*', '/', NEWLINE or EOF.
+  Recovery: Error production.
+  Action: Parsed extra right-hand side and ignored it.
+  Parsing continued.
+Parsing complete: 5 statement(s).
+Line 3: 2
+Line 4: v = 4
+Line 5: 5
+Line 6: w = 4
+Line 7: z = 8
+================ COMPILATION SUMMARY ================
+Lexical errors:     0
+Syntax errors:      3  (panic-mode: 0, phrase-level: 0, error-productions: 3)
+Evaluation errors:  0
+Result: finished with 3 error(s); parsing recovered and continued.
+=====================================================
